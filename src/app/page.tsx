@@ -1,103 +1,90 @@
+// src/app/page.tsx
 import Image from "next/image";
+import { Facebook, Instagram, Github } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+    <main
+      className="flex flex-col items-center p-6 min-h-screen bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100"
+    >
+      {/* Header with Picture Left + Name Right */}
+      <header
+        className="flex items-center p-6 w-full max-w-3xl text-white bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl shadow-md duration-700 ease-in-out transform transition hover:scale-105 hover:shadow-xl"
+      >
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
+          src="/hero.jpg" 
+          alt="My Picture"
+          width={100}
+          height={100}
+          className="rounded-full border-2 border-white shadow-md"
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+        <h1 className="ml-6 text-3xl font-bold animate-fadeIn">Tayyasar Lali</h1>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
+      {/* Details Section */}
+      <section className="flex-1 mt-10 max-w-2xl text-center animate-fadeIn">
+        <h2 className="mb-4 text-2xl font-semibold text-gray-800">My Details</h2>
+        <p className="mb-2 text-gray-700">
+          <strong>My Name:</strong> Tayyasar Lali
+        </p>
+        <p className="mb-6 text-gray-700">
+          <strong>Father Name:</strong> Ahmad Sher Lali
+        </p>
+
+        {/* About Me */}
+        <h2 className="mb-3 text-xl font-semibold text-gray-800">About Me</h2>
+        <p className="text-gray-700 leading-relaxed">
+          I am learning AI skills and working on projects to create modern,
+          user-friendly and efficient solutions. My goal is to improve my
+          knowledge and grow in the field of technology.
+        </p>
+      </section>
+
+      {/* Footer */}
+      <footer
+        className="py-6 mt-10 w-full text-white text-center bg-gradient-to-r from-blue-600 to-purple-600 rounded-t-2xl shadow-inner duration-700 ease-in-out transform transition hover:scale-105 hover:shadow-xl"
+      >
+        <p className="mb-2">📧 Email: tayyasarlali363@gmail.com</p>
+        <p className="mb-4">
+          💬 WhatsApp:{"03309060621 "}
           <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://wa.me/923309060621"
             target="_blank"
             rel="noopener noreferrer"
+            className="underline hover:text-gray-200"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
+            Chat with me
+          </a>
+        </p>
+
+        {/* Social Icons */}
+        <div className="flex justify-center gap-6">
+          <a
+            href="https://facebook.com/tayyasarlali"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-gray-200 transition transform hover:scale-125"
+          >
+            <Facebook size={24} />
           </a>
           <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://instagram.com/tayyasarlali"
             target="_blank"
             rel="noopener noreferrer"
+            className="hover:text-gray-200 transition transform hover:scale-125"
           >
-            Read our docs
+            <Instagram size={24} />
+          </a>
+          <a
+            href="https://github.com/tayyasarlali"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-gray-200 transition transform hover:scale-125"
+          >
+            <Github size={24} />
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
       </footer>
-    </div>
+    </main>
   );
 }
